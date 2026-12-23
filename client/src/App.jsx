@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API = "http://localhost:5000/api/items";
+const API = "https://campusfind-api-yvq8.onrender.com/api/items";
 
 function App() {
   const [items, setItems] = useState([]);
